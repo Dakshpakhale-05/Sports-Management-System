@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sport Details</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .card {
+            background: white;
+            width: 650px;
+            padding: 40px;
+            border-radius: 18px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.35);
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 32px;
+        }
+
+        .info {
+            font-size: 18px;
+            margin: 15px 0;
+        }
+
+        .info span {
+            font-weight: bold;
+        }
+
+        .btn-group {
+            text-align: center;
+            margin-top: 35px;
+        }
+
+        .btn {
+            padding: 12px 26px;
+            font-size: 16px;
+            border-radius: 8px;
+            text-decoration: none;
+            margin: 0 10px;
+            display: inline-block;
+            cursor: pointer;
+        }
+
+        .register {
+            background: #28a745;
+            color: white;
+        }
+
+        .register:hover {
+            background: #218838;
+        }
+
+        .back {
+            background: #007bff;
+            color: white;
+        }
+
+        .back:hover {
+            background: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h1 id="sportName">Sport</h1>
+
+    <div class="info">📅 Upcoming Event: <span id="eventDate"></span></div>
+    <div class="info">👥 Registered Teams: <span id="teamCount"></span></div>
+
+    <div class="btn-group">
+        <!-- REGISTER BUTTON -->
+        <a id="registerBtn" class="btn register">Register for Event</a>
+
+        <!-- BACK BUTTON -->
+        <a href="/dashboard.html" class="btn back">← Back to Dashboard</a>
+    </div>
+</div>
+
+<script>
+    // Get sport from URL
+    const params = new URLSearchParams(window.location.search);
+    const sport = params.get("sport");
+
+    // Sport-wise data (static for now)
+    const sportData = {
+        Badminton: { date: "15 April 2025", teams: 16 },
+        Cricket: { date: "20 April 2025", teams: 8 },
+        Football: { date: "25 April 2025", teams: 12 },
+        Hockey: { date: "30 April 2025", teams: 10 },
+        Chess: { date: "18 April 2025", teams: 20 },
+        Carrom: { date: "22 April 2025", teams: 14 },
+        Volleyball: { date: "27 April 2025", teams: 9 }
+    };
+
+    if (sport && sportData[sport]) {
+        document.getElementById("sportName").innerText = sport;
+        document.getElementById("eventDate").innerText = sportData[sport].date;
+        document.getElementById("teamCount").innerText = sportData[sport].teams;
+
+        // Register link with sport name
+        document.getElementById("registerBtn").href =
+            `/participant.html?sport=${sport}`;
+    } else {
+        document.getElementById("sportName").innerText = "Sport Not Found";
+        document.getElementById("eventDate").innerText = "-";
+        document.getElementById("teamCount").innerText = "-";
+    }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upcoming Sports Events</title>
+
+    <style>
+        body {
+            background: lightblue;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            margin-bottom: 20px;
+        }
+
+        .events-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .event-box {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+
+        button {
+            background: green;
+            color: white;
+            padding: 10px;
+            border: none;
+            width: 100%;
+            border-radius: 6px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background: darkgreen;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Upcoming Sports Events</h1>
+
+    <div class="events-container">
+
+        <div class="event-box">
+            <h3>Cricket</h3>
+            <p>Date: 2026-01-10</p>
+            <form action="/participant.html" method="GET">
+                <input type="hidden" name="sport" value="Cricket">
+                <button type="submit">Register</button>
+            </form>
+            
+        </div>
+
+        <div class="event-box">
+            <h3>Football</h3>
+            <p>Date: 2026-01-12</p>
+            <form action="/participant.html" method="GET">
+                <input type="hidden" name="sport" value="Football">
+                <button type="submit">Register</button>
+            </form>
+            
+        </div>
+
+        <div class="event-box">
+            <h3>Basketball</h3>
+            <p>Date: 2026-01-15</p>
+            <form action="/participant.html" method="GET">
+                <input type="hidden" name="sport" value="Basketball">
+                <button type="submit">Register</button>
+            </form>
+            
+        </div>
+
+        <div class="event-box">
+            <h3>Tennis</h3>
+            <p>Date: 2026-01-18</p>
+            <form action="/participant.html" method="GET">
+                <input type="hidden" name="sport" value="Tennis">
+                <button type="submit">Register</button>
+            </form>
+            
+        </div>
+
+        <div class="event-box">
+            <h3>Badminton</h3>
+            <p>Date: 2026-01-20</p>
+            <form action="/participant.html" method="GET">
+                <input type="hidden" name="sport" value="Badminton">
+                <button type="submit">Register</button>
+            </form>
+            
+        </div>
+
+        <div class="event-box">
+            <h3>Volleyball</h3>
+            <p>Date: 2025-01-25</p>
+            <form action="/participant.html" method="GET">
+                <input type="hidden" name="sport" value="Volleyball">
+                <button type="submit">Register</button>
+            </form>
+            
+        </div>
+
+    </div>
+
+</body>
+</html>

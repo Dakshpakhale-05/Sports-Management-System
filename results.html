@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Past Match Results</title>
+    <style>
+        body {
+            background: #d7e9ff;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        h1 {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .results-container {
+            max-width: 1000px;
+            margin: 40px auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .result-card {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+
+        .sport {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .winner {
+            color: green;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        .loser {
+            color: red;
+            margin-top: 5px;
+        }
+
+        .score {
+            margin-top: 10px;
+            font-size: 14px;
+            color: #555;
+        }
+
+        .btn-back {
+            display: block;
+            width: 200px;
+            margin: 30px auto;
+            padding: 12px;
+            text-align: center;
+            background: #007bff;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+        }
+
+        .btn-back:hover {
+            background: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+<h1>🏆 Past Match Results</h1>
+
+<div class="results-container">
+
+    <div class="result-card">
+        <div class="sport">Cricket</div>
+        <div class="winner">Winner: Team India</div>
+        <div class="loser">Loser: Team Australia</div>
+        <div class="score">Score: 287 / 245</div>
+    </div>
+
+    <div class="result-card">
+        <div class="sport">Football</div>
+        <div class="winner">Winner: Team Brazil</div>
+        <div class="loser">Loser: Team Germany</div>
+        <div class="score">Score: 3 - 1</div>
+    </div>
+
+    <div class="result-card">
+        <div class="sport">Badminton</div>
+        <div class="winner">Winner: Team A</div>
+        <div class="loser">Loser: Team B</div>
+        <div class="score">Sets: 2 - 1</div>
+    </div>
+
+    <div class="result-card">
+        <div class="sport">Hockey</div>
+        <div class="winner">Winner: Team Punjab</div>
+        <div class="loser">Loser: Team Haryana</div>
+        <div class="score">Score: 4 - 2</div>
+    </div>
+
+</div>
+
+<a href="/dashboard.html" class="btn-back">⬅ Back to Dashboard</a>
+
+</body>
+</html>
